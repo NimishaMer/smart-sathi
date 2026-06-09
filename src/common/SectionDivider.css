@@ -1,0 +1,54 @@
+.divider-container1 {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    width: 100%;
+}
+
+.divider-container1::before,
+.divider-container1::after {
+    content: '';
+    flex: 1;
+    border-bottom: 3px solid #ccc;
+}
+
+/* TITLE TAG WITH PREMIUM EFFECT */
+
+.section-title1 {
+    display: inline-block;
+    background-color: #34ADF4;
+    color: white;
+    padding: 8px 25px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Shine effect like cards */
+.section-title1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.25);
+    transition: left 0.5s ease;
+}
+
+/* HOVER EFFECT — UPLIFT + SHINE + HEAVY SHADOW */
+.section-title1:hover {
+    /* transform: translateY(-6px); */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+.section-title1:hover::before {
+    left: 100%;
+}

@@ -1,0 +1,101 @@
+
+
+.pv-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.pv-subtitle {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 16px;
+}
+
+.pv-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+
+/* 🔥 CARD OUTER GRADIENT BORDER */
+.pv-card-new {
+    margin-top: 20px;
+    padding: 0;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    border: 12px solid transparent;
+   background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(0deg, var(--accent), #b4b4b4) border-box;
+
+    height: 242px;
+    width: 250px;
+    box-shadow:
+        0 2px 4px rgba(0,0,0,0.05),
+        0 8px 16px rgba(0,0,0,0.10);
+}
+
+.pv-card-new:hover {
+    transform: translateY(-4px);
+}
+
+/* TOP AREA */
+.pv-card-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 10px;
+}
+
+/* 🔥 OUTER CIRCLE GRADIENT BORDER */
+.pv-circle-outer {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+
+    border: 6px solid transparent;
+ background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(0deg, var(--accent), #d1d1d1) border-box;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* INNER CIRCLE */
+.pv-circle-new {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* BOTTOM BAND */
+.pv-bottom-band {
+    background: var(--accent);
+    padding: 18px 0;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+
+}

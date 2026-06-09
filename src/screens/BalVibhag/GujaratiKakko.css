@@ -1,0 +1,138 @@
+.kakko-container {
+    width: 75%;
+    margin: auto;
+    margin-top: 20px;
+}
+
+/* Back Button */
+.kakko-back-btn {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.kakko-title {
+    text-align: center;
+    font-size: 2.3rem;
+    margin-bottom: 25px;
+}
+
+/* GRID */
+.kakko-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 20px;
+}
+
+/* CARD */
+.kakko-card {
+    background: white;
+    border: 2px solid #b3e0ff;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+/* LIFT EFFECT */
+.kakko-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.20);
+}
+
+/* SHINE EFFECT */
+.kakko-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.15);
+    transition: left 0.5s ease;
+}
+
+.kakko-card:hover::before {
+    left: 100%;
+}
+/* Smooth zoom animation */
+.kakko-letter,
+.kakko-img,
+.kakko-emoji {
+    transition: transform 0.3s ease;
+}
+
+/* ZOOM BOTH SIDE ON HOVER */
+.kakko-card:hover .kakko-letter {
+    transform: scale(1.1);
+}
+
+.kakko-card:hover .kakko-img,
+.kakko-card:hover .kakko-emoji {
+    transform: scale(1.15);
+}
+
+
+/* LEFT SIDE */
+.kakko-left {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.kakko-letter {
+    font-size: 55px;
+    font-weight: 800;
+}
+
+.kakko-word {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* RIGHT SIDE */
+.kakko-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kakko-img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.kakko-emoji {
+    font-size: 55px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .kakko-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .kakko-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .kakko-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

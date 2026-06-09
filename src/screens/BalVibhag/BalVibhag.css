@@ -1,0 +1,150 @@
+/* ===== FIXED GRID → FLEXBOX (PERFECT CENTERING) ===== */
+.bal-vibhag-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+.bal-vibhag-container {
+    width: 100%;
+}
+
+/* Card Base UI */
+.bal-vibhag-card {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    height: 175px;
+    width: 257px;
+    /* --- FIXED WIDTH FOR PERFECT CENTER --- */
+    border: 1px solid #3498db;
+}
+
+.bal-vibhag-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.25);
+}
+
+.bal-vibhag-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.15);
+    transition: left 0.5s ease;
+    z-index: 1;
+}
+
+.bal-vibhag-card:hover::before {
+    left: 100%;
+}
+
+.bal-vibhag-card-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    z-index: 2;
+    padding: 0;
+    color: #fff;
+}
+
+/* Image clean no-cut fix */
+.bal-vibhag-card-image-wrapper {
+    width: 100%;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.bal-vibhag-card-image {
+    width: 65%;
+    height: 65%;
+    object-fit: contain;
+    padding: 10px;
+    transition: transform 0.4s ease;
+}
+
+.bal-vibhag-card:hover .bal-vibhag-card-image {
+    transform: scale(1.08);
+}
+
+.bal-vibhag-card-image-placeholder {
+    font-size: 3rem;
+    opacity: 0.8;
+}
+
+.bal-vibhag-card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    color: white;
+    margin: 12px 0 0;
+    padding: 0 16px 16px;
+    line-height: 1.3;
+    word-wrap: break-word;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Empty State */
+.bal-vibhag-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: #666;
+}
+
+.bal-vibhag-empty-icon {
+    font-size: 4rem;
+    opacity: 0.5;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+    .bal-vibhag-grid {
+        justify-content: center;
+    }
+
+    .bal-vibhag-card {
+        width: 280px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .bal-vibhag-grid {
+        justify-content: center;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .bal-vibhag-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .bal-vibhag-card-title {
+        font-size: 1rem;
+    }
+
+    .bal-vibhag-grid {
+        padding: 10px;
+        gap: 15px;
+    }
+}

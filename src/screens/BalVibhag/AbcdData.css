@@ -1,0 +1,120 @@
+.abcd-container {
+    width: 75%;
+    margin: auto;
+    margin-top: 20px;
+}
+
+/* GRID */
+.abcd-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 20px;
+}
+
+/* CARD */
+.abcd-card {
+    background: white;
+    border: 2px solid #b3e0ff;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+/* LIFT EFFECT */
+.abcd-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.20);
+}
+
+/* SHINE EFFECT */
+.abcd-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.15);
+    transition: left 0.5s ease;
+}
+
+.abcd-card:hover::before {
+    left: 100%;
+}
+/* Smooth animation */
+.abcd-letter,
+.abcd-img,
+.abcd-emoji {
+    transition: transform 0.3s ease;
+}
+
+/* ZOOM ON HOVER */
+.abcd-card:hover .abcd-letter {
+    transform: scale(1.1);
+}
+
+.abcd-card:hover .abcd-img,
+.abcd-card:hover .abcd-emoji {
+    transform: scale(1.15);
+}
+
+/* LEFT SIDE */
+.abcd-left {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.abcd-letter {
+    font-size: 55px;
+    font-weight: 800;
+}
+
+.abcd-word {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* RIGHT */
+.abcd-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.abcd-img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.abcd-emoji {
+    font-size: 55px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .abcd-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .abcd-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .abcd-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

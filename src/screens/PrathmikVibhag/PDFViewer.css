@@ -1,0 +1,93 @@
+.pdf-viewer-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffff !important;
+}
+
+.pdf-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  width: 70%;
+  margin: auto;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.back-btn {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.back-btn:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.download-icon {
+  font-size: 20px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.pdf-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.download-btn {
+  background: #4CAF50;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.download-btn:hover {
+  background: #45a049;
+}
+
+.pdf-content {
+  flex: 1;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.pdf-iframe {
+  border: none;
+  width: 100%;
+  height: 100%;
+}
+
+.pdf-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 20px;
+}
+
+.pdf-error h2 {
+  color: #666;
+}
+
+.pdf-error button {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

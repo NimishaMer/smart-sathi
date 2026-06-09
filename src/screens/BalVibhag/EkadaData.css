@@ -1,0 +1,109 @@
+/* GRID - 3 CARDS PER ROW */
+.ekada-grid {
+    width: 70%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* CARD */
+.ekada-card {
+    position: relative;
+    background: #fff;
+    border: 2px solid #bde5ff;
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* Lift Effect */
+.ekada-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.20);
+}
+
+/* Shine Effect */
+.ekada-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.15);
+    transition: left 0.5s ease;
+    z-index: 1;
+}
+
+.ekada-card:hover::before {
+    left: 100%;
+}
+
+/* CONTENT Z-INDEX FIX */
+.ekada-number,
+.ekada-text {
+    position: relative;
+    z-index: 2;
+}
+
+/* NUMBER (ONLY THIS GETS COLOR) */
+.ekada-number {
+    font-size: 55px;
+    font-weight: 900;
+}
+
+/* TEXT AREA */
+.ekada-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Gujarati Title – SAME COLOR AS NUMBER */
+.ekada-guj-title {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+/* English – ALWAYS BLACK */
+.ekada-eng {
+    font-size: 20px;
+}
+
+/* Hindi – ALWAYS GRAY */
+.ekada-hindi {
+    font-size: 18px;
+    color: #444;
+}
+/* Hover Zoom Effect (same as bal-vibhag-card image zoom) */
+.ekada-card:hover .ekada-number {
+    transform: scale(1.1);
+}
+
+/* Smooth Animation */
+.ekada-number {
+    transition: transform 0.3s ease;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .ekada-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .ekada-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

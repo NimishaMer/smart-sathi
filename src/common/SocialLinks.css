@@ -1,0 +1,145 @@
+/* Social links card wrapper */
+.social-links-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    /* padding: 0 12px; */
+    margin-bottom: 20px;
+}
+
+.social-links-card {
+    background-size: cover;
+    background-position: center;
+    border-radius: 25px;
+    border: 1px solid #BDE4F8;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    width: 90%;
+    max-width: 750px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+/* ICON GRID */
+.social-links-grid {
+    display: flex;
+    gap: 70px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Each social link */
+.social-link {
+    width: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* ICON CIRCLE */
+.social-link .social-link-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(12, 24, 66, 0.10);
+    transition: transform .12s ease, box-shadow .12s ease;
+    border: 6px solid #2db8ff;
+}
+
+.social-link:hover .social-link-icon {
+    transform: translateY(-5px);
+}
+
+/* Image icon */
+.social-link .social-link-icon img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+/* Hide label */
+.social-link-name {
+    display: none;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 992px) {
+
+    .social-links-card {
+        width: 80%;
+        padding: 40px 20px;
+    }
+
+    .social-links-grid {
+        gap: 50px;
+    }
+
+    .social-link .social-link-icon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .social-link .social-link-icon img {
+        width: 55px;
+        height: 55px;
+    }
+
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+
+    .social-links-card {
+        width: 95%;
+        padding: 30px 15px;
+    }
+
+    .social-links-grid {
+        gap: 30px;
+    }
+
+    .social-link .social-link-icon {
+        width: 70px;
+        height: 70px;
+        border-width: 4px;
+    }
+
+    .social-link .social-link-icon img {
+        width: 45px;
+        height: 45px;
+    }
+
+}
+
+/* ---------- Small Mobile ---------- */
+
+@media (max-width: 480px) {
+
+    .social-links-grid {
+        gap: 20px;
+    }
+
+    .social-link .social-link-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .social-link .social-link-icon img {
+        width: 40px;
+        height: 40px;
+    }
+
+}
